@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Player Spotlight</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Soccer Player Spotlight</h1>
+        <p>Select a player to add them to your spotlight lineup.</p>
+    </header>
+
+    <main>
+        <section id="player-list">
+            <h2>Players</h2>
+
+            <div class="player" data-name="Lionel Messi" data-img="images/messi.jpg">
+                <img src="images/messi.jpg" alt="Lionel Messi">
+                <h3>Lionel Messi</h3>
+                <button class="add-btn">Add to Spotlight</button>
+            </div>
+
+            <div class="player" data-name="Cristiano Ronaldo" data-img="images/ronaldo.jpg">
+                <img src="images/ronaldo.jpg" alt="Cristiano Ronaldo">
+                <h3>Cristiano Ronaldo</h3>
+                <button class="add-btn">Add to Spotlight</button>
+            </div>
+
+            <div class="player" data-name="Kylian Mbappe" data-img="images/mbappe.jpg">
+                <img src="images/mbappe.jpg" alt="Kylian Mbappe">
+                <h3>Kylian Mbappé</h3>
+                <button class="add-btn">Add to Spotlight</button>
+            </div>
+
+            <div class="player" data-name="Neymar Junior" data-img="images/neymar.jpg">
+                <img src="images/neymar.jpg" alt="Neymar Junior">
+                <h3>Neymar Junior</h3>
+                <button class="add-btn">Add to Spotlight</button>
+            </div>
+
+            <div class="player" data-name="Erling Haaland" data-img="images/haaland.jpg">
+                <img src="images/haaland.jpg" alt="Erling Haaland">
+                <h3>Erling Haaland</h3>
+                <button class="add-btn">Add to Spotlight</button>
+            </div>
+        </section>
+
+        <section id="spotlight">
+            <h2>Your Spotlight</h2>
+            <div id="spotlight-container"></div>
+        </section>
+    </main>
+
+</body>
+</html>
